@@ -54,3 +54,19 @@ Test configuration, local and HPC execution, failure recovery, reproducible expo
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own local Tauri/Rust/TypeScript workbench, not scientific calculations. Discover capabilities and run installed versioned tools through documented interfaces; support partial installations.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| UI-01.1 | UI-01 | Design research workflow navigation | Display available models, data contracts, validation status and optional dependencies, with clear unavailable states. |
+| UI-02.1 | UI-02 | Define safe backend command and file boundaries | Use typed requests, explicit file selection, local permissions and no shell command construction from untrusted input. Test path and schema validation. |
+| UI-03.1 | UI-03 | Implement experiment configuration and results views | Display units, model version, plot axes, uncertainty, run status, and machine-readable export with provenance. |
+| UI-04.1 | UI-04 | Implement plugin discovery and compatibility | Validate optional plugin manifests, contract versions and supported capabilities; do not execute unknown plugins on discovery. |
+| UI-05.1 | UI-05 | Develop asynchronous compute interaction | Show local/HPC resource request, queue state, progress, failure, cancellation and restart; test against a mock engine. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.

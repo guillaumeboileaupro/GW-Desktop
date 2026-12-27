@@ -6,3 +6,13 @@
 - [ ] **UI-04 - Add generic local plugin protocol**: Discover explicitly installed compatible plugins by manifest and version; avoid automatic execution of unknown code.
 - [ ] **UI-05 - Connect distributed computing**: Submit validated workflows through GW-Compute, show scheduler status, support cancellation and recoverable jobs.
 - [ ] **UI-06 - Qualify user journeys**: Test configuration, local and HPC execution, failure recovery, reproducible export and Linux packaging.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **UI-01.1 - Design research workflow navigation**: Display available models, data contracts, validation status and optional dependencies, with clear unavailable states.
+- [ ] **UI-02.1 - Define safe backend command and file boundaries**: Use typed requests, explicit file selection, local permissions and no shell command construction from untrusted input. Test path and schema validation.
+- [ ] **UI-03.1 - Implement experiment configuration and results views**: Display units, model version, plot axes, uncertainty, run status, and machine-readable export with provenance.
+- [ ] **UI-04.1 - Implement plugin discovery and compatibility**: Validate optional plugin manifests, contract versions and supported capabilities; do not execute unknown plugins on discovery.
+- [ ] **UI-05.1 - Develop asynchronous compute interaction**: Show local/HPC resource request, queue state, progress, failure, cancellation and restart; test against a mock engine.

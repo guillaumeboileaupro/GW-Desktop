@@ -4,6 +4,10 @@
 
 Linux desktop scientific workbench with Tauri, Rust and TypeScript.
 
+## Ownership and interface boundaries
+
+Own local Tauri/Rust/TypeScript workbench, not scientific calculations. Discover capabilities and run installed versioned tools through documented interfaces; support partial installations.
+
 ## Working on this repository
 
 - Keep domain responsibilities and interface contracts explicit.
@@ -12,6 +16,21 @@ Linux desktop scientific workbench with Tauri, Rust and TypeScript.
 - For numerical changes, record reference comparisons and tolerances.
 - For optimization changes, compare elapsed time, peak memory and numerical agreement.
 - Keep dependency releases and contracts compatible with their documented versions.
+
+## Development sequence
+
+1. Select a task and checkpoint in [TODO.md](TODO.md); read its acceptance criteria in [DEV_PLAN.md](DEV_PLAN.md).
+2. Define input/output contracts, units, supported domain, failure states and the smallest independent fixture before implementing behavior.
+3. Keep optional backends independently installable. Compare scientifically meaningful outputs using an independently justified tolerance; record runtime and peak memory for performance changes.
+4. Extend tests for normal, boundary and invalid cases. Distinguish contract fixtures from physical reference results. Update the matching task only when evidence exists.
+
+## Domain priorities
+
+- UI-01.1: Design research workflow navigation.
+- UI-02.1: Define safe backend command and file boundaries.
+- UI-03.1: Implement experiment configuration and results views.
+- UI-04.1: Implement plugin discovery and compatibility.
+- UI-05.1: Develop asynchronous compute interaction.
 
 ## Checks
 
