@@ -21,3 +21,5 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Render a small known time series and its measured periodogram separately from the theoretical PSD overlay; derive axis units from physical observable metadata. Reject overlay of incompatible observable/calibration or channel bases.
 - [ ] Display sample count, cadence, duration, frequency resolution and modeled band before launching jobs; show numerical-only versus physically qualified run status, and verify bounded preview memory.
+
+- [x] Implement spectral display metadata and common-band checks for theory, periodogram and Welch estimates; reject incompatible physical observables, calibration or channel basis even when SI units match. `tests/spectralView.test.ts` covers the LISA/ET mismatch and witness velocity density units. Actual plot view and job integration remain open.
