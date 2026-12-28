@@ -16,3 +16,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **UI-03.1 - Implement experiment configuration and results views**: Display units, model version, plot axes, uncertainty, run status, and machine-readable export with provenance.
 - [ ] **UI-04.1 - Implement plugin discovery and compatibility**: Validate optional plugin manifests, contract versions and supported capabilities; do not execute unknown plugins on discovery.
 - [ ] **UI-05.1 - Develop asynchronous compute interaction**: Show local/HPC resource request, queue state, progress, failure, cancellation and restart; test against a mock engine.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Render a small known time series and its measured periodogram separately from the theoretical PSD overlay; derive axis units from physical observable metadata. Reject overlay of incompatible observable/calibration or channel bases.
+- [ ] Display sample count, cadence, duration, frequency resolution and modeled band before launching jobs; show numerical-only versus physically qualified run status, and verify bounded preview memory.
