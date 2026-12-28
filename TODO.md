@@ -23,3 +23,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] Display sample count, cadence, duration, frequency resolution and modeled band before launching jobs; show numerical-only versus physically qualified run status, and verify bounded preview memory.
 
 - [x] Implement spectral display metadata and common-band checks for theory, periodogram and Welch estimates; reject incompatible physical observables, calibration or channel basis even when SI units match. `tests/spectralView.test.ts` covers the LISA/ET mismatch and witness velocity density units. Actual plot view and job integration remain open.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **UI-03.2**: Implement signal-only, noise-only and mixed time-series/CSD inspection using bounded preview from a GW-Core spectral record. Expose complex cross-spectrum (real/imaginary or magnitude/phase), calibration/response generation, epoch, valid sample mask, and distinguish theory, single periodogram and Welch average. Reject incompatible overlays.
+- [ ] **UI-03.3**: Surface explicit physical qualification state and dependency warnings for CReMA harmonic and ET-D mirror pilots; show reproducible parameters and artifact checksums without labeling them validated astrophysical observations. Test unavailable/missing dependencies and exact mixed-spectrum reconstruction display.
