@@ -70,3 +70,16 @@ Start with contracts and independently runnable synthetic fixtures. Implement mo
 | UI-05.1 | UI-05 | Develop asynchronous compute interaction | Show local/HPC resource request, queue state, progress, failure, cancellation and restart; test against a mock engine. |
 
 Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.
+
+## Native production gate
+
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Keep Tauri/Rust backend and TypeScript frontend. Invoke versioned native Rust/C++ scientific jobs through GW-Compute; Python notebooks/CLI integration is optional and not required for desktop execution.
+
+1. Inventory validated reference kernels and boundary contracts.
+2. Implement independent Rust production libraries and C++ scientific/GPU kernels by demonstrated need; expose safe PyO3/pybind11 adapters.
+3. Compare against Python/reference physics using versioned constants, data, seeds and tolerances.
+4. Measure parallel scaling, memory, deterministic CPU behavior and supported GPU/HPC execution through GW-Compute; preserve Linux-only qualification.
+
+Python-only implementation is not production completion.
