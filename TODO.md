@@ -28,3 +28,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **UI-03.2**: Implement signal-only, noise-only and mixed time-series/CSD inspection using bounded preview from a GW-Core spectral record. Expose complex cross-spectrum (real/imaginary or magnitude/phase), calibration/response generation, epoch, valid sample mask, and distinguish theory, single periodogram and Welch average. Reject incompatible overlays.
 - [ ] **UI-03.3**: Surface explicit physical qualification state and dependency warnings for CReMA harmonic and ET-D mirror pilots; show reproducible parameters and artifact checksums without labeling them validated astrophysical observations. Test unavailable/missing dependencies and exact mixed-spectrum reconstruction display.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Keep Tauri/Rust backend and TypeScript frontend. Invoke versioned native Rust/C++ scientific jobs through GW-Compute; Python notebooks/CLI integration is optional and not required for desktop execution. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
