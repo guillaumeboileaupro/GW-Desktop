@@ -49,6 +49,7 @@ node --experimental-strip-types --test tests/*.test.ts
 - [Tasks](TODO.md)
 - [Validation](docs/VALIDATION.md)
 - [User workflows](docs/USER_EXPERIENCE.md)
+- [Notebook interface](docs/NOTEBOOK_INTERFACE.md)
 
 ## Licence
 
